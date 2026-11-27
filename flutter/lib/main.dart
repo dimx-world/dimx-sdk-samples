@@ -4,8 +4,8 @@ import 'package:dimx_flutter_sdk/dimx_flutter_sdk.dart';
 
 // docs:begin urls
 // A public DimensionX experience: the dimension and one of its locations.
-const demoArUrl = 'https://go.dimx.world/?dim=3358080808&loc=2134961551&live=1&place=1';
-const demoWebUrl = 'https://go.dimx.world/?dim=3358080808';
+const demoArUrl = 'https://go.dimx.world/d/3358080808?loc=2134961551&live=1&place=1';
+const demoWebUrl = 'https://go.dimx.world/d/3358080808';
 // docs:end
 
 void main() {

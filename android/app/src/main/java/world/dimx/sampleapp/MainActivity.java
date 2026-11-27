@@ -24,8 +24,8 @@ public class MainActivity extends AppCompatActivity {
 
     // docs:begin urls
     // A public DimensionX experience: the dimension and one of its locations.
-    private static final String AR_URL = "https://go.dimx.world/?dim=3358080808&loc=2134961551&live=1&place=1";
-    private static final String WEB_URL = "https://go.dimx.world/?dim=3358080808";
+    private static final String AR_URL = "https://go.dimx.world/d/3358080808?loc=2134961551&live=1&place=1";
+    private static final String WEB_URL = "https://go.dimx.world/d/3358080808";
     // docs:end
 
     private static final String[] PERMISSIONS = {

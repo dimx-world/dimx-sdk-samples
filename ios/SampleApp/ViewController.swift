@@ -10,8 +10,8 @@ class ViewController: UIViewController {
 
     // docs:begin urls
     // A public DimensionX experience: the dimension and one of its locations.
-    private let arUrl = "https://go.dimx.world/?dim=3358080808&loc=2134961551&live=1&place=1"
-    private let webUrl = "https://go.dimx.world/?dim=3358080808"
+    private let arUrl = "https://go.dimx.world/d/3358080808?loc=2134961551&live=1&place=1"
+    private let webUrl = "https://go.dimx.world/d/3358080808"
     // docs:end
 
     // docs:begin screens

@@ -16,8 +16,8 @@ import { initializeDimxSdk, showARScreen, showWebScreen } from '@dimx/react-nati
 
 // docs:begin urls
 // A public DimensionX experience: the dimension and one of its locations.
-const DEMO_AR_URL = 'https://go.dimx.world/?dim=3358080808&loc=2134961551&live=1&place=1';
-const DEMO_WEB_URL = 'https://go.dimx.world/?dim=3358080808';
+const DEMO_AR_URL = 'https://go.dimx.world/d/3358080808?loc=2134961551&live=1&place=1';
+const DEMO_WEB_URL = 'https://go.dimx.world/d/3358080808';
 const DEFAULT_APP_URL = 'https://go.dimx.world';
 // docs:end
 
